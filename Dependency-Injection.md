@@ -37,7 +37,7 @@ let resolver = DIContainer.shared.resolver
 
 Он используется в `DIContainer.initialize(window:)`, где передаётся текущий UIWindow.
 
-## Назначение
+### Назначение
 
 * Регистрирует `AppRouter`
 * Передаёт UIWindow в инициализаторы зависимостей, которым он нужен
