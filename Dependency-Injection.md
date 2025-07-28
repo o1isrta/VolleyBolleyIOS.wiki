@@ -92,4 +92,4 @@ assembler = Assembler([
 
 ## 📎 Связанные компоненты
 
-* 🧭 [[Navigation (AppRouter)]]
+* 🧭 [[Navigation]]
