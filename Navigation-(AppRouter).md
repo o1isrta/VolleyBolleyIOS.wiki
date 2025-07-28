@@ -97,8 +97,6 @@ router.onFinish = { [weak self] in
 
 ## 📎 Связанные компоненты
 
-* [[UserSessionService]]
-* [[Onboarding Module]]
-* [[Auth Module]]
+* [[Persistence Services]]
 * [[MainAppRouter]]
 * [[Dependency Injection]]
