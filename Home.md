@@ -9,6 +9,6 @@
 - 🔁 [[Git Flow]]
 - 🧱 [[Feature Modules]]
 - 💉 [[Dependency Injection]]
-- 🧭 [[Navigation (AppRouter)]]
+- 🧭 [[Navigation]]
 - 💬 [[FAQ]]
 
