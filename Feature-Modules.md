@@ -105,5 +105,5 @@ final class NewFeatureAssembly: Assembly {
 
 * [[Architecture Overview]]
 * [[Dependency Injection]]
-* [[Navigation (AppRouter)]]
+* [[Navigation]]
 
